@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **MSI Modern 14 a10m MS-14B3** — [EFI Download](https://github.com/ocboot/MSI-Modern-Hackintosh-EFI/releases/download/latest/MSI-Modern-14-a10m-MS-14B3-EFI.7z) · [Details](https://ocboot.com/msi-modern-14-a10m-ms-14b3-efi/)
+- **MSI Modern 14 a10m MS-14B3** — [EFI Download](https://github.com/ocboot/MSI-Modern-Hackintosh-EFI/releases/download/latest/MSI-Modern-14-a10m-MS-14B3-EFI.7z) · [Details](https://ocboot.com/msi-modern-14-a10m-ms-14b3-hackintosh-efi/)
 
 ## Installation Guide
 
